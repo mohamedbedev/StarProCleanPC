@@ -1,0 +1,127 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\GitProject\\StarProCleanPC\\StarProCleanPC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9A100030-6EF8-62A6-25FA-ABCA0CFBDB4F}|StarProCleanPC.csproj|e:\\gitproject\\starprocleanpc\\starprocleanpc\\fullcleanwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A100030-6EF8-62A6-25FA-ABCA0CFBDB4F}|StarProCleanPC.csproj|solutionrelative:fullcleanwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A100030-6EF8-62A6-25FA-ABCA0CFBDB4F}|StarProCleanPC.csproj|e:\\gitproject\\starprocleanpc\\starprocleanpc\\fastcleanwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A100030-6EF8-62A6-25FA-ABCA0CFBDB4F}|StarProCleanPC.csproj|solutionrelative:fastcleanwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A100030-6EF8-62A6-25FA-ABCA0CFBDB4F}|StarProCleanPC.csproj|e:\\gitproject\\starprocleanpc\\starprocleanpc\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A100030-6EF8-62A6-25FA-ABCA0CFBDB4F}|StarProCleanPC.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A100030-6EF8-62A6-25FA-ABCA0CFBDB4F}|StarProCleanPC.csproj|e:\\gitproject\\starprocleanpc\\starprocleanpc\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9A100030-6EF8-62A6-25FA-ABCA0CFBDB4F}|StarProCleanPC.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A100030-6EF8-62A6-25FA-ABCA0CFBDB4F}|StarProCleanPC.csproj|e:\\gitproject\\starprocleanpc\\starprocleanpc\\fastcleanwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9A100030-6EF8-62A6-25FA-ABCA0CFBDB4F}|StarProCleanPC.csproj|solutionrelative:fastcleanwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A100030-6EF8-62A6-25FA-ABCA0CFBDB4F}|StarProCleanPC.csproj|e:\\gitproject\\starprocleanpc\\starprocleanpc\\fullcleanwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9A100030-6EF8-62A6-25FA-ABCA0CFBDB4F}|StarProCleanPC.csproj|solutionrelative:fullcleanwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "E:\\GitProject\\StarProCleanPC\\StarProCleanPC\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "E:\\GitProject\\StarProCleanPC\\StarProCleanPC\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T08:04:52.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FastCleanWindow.xaml.cs",
+              "DocumentMoniker": "E:\\GitProject\\StarProCleanPC\\StarProCleanPC\\FastCleanWindow.xaml.cs",
+              "RelativeDocumentMoniker": "FastCleanWindow.xaml.cs",
+              "ToolTip": "E:\\GitProject\\StarProCleanPC\\StarProCleanPC\\FastCleanWindow.xaml.cs",
+              "RelativeToolTip": "FastCleanWindow.xaml.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAADwv5wAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T08:04:46.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FullCleanWindow.xaml.cs",
+              "DocumentMoniker": "E:\\GitProject\\StarProCleanPC\\StarProCleanPC\\FullCleanWindow.xaml.cs",
+              "RelativeDocumentMoniker": "FullCleanWindow.xaml.cs",
+              "ToolTip": "E:\\GitProject\\StarProCleanPC\\StarProCleanPC\\FullCleanWindow.xaml.cs",
+              "RelativeToolTip": "FullCleanWindow.xaml.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAwwLYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T08:04:33.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FastCleanWindow.xaml",
+              "DocumentMoniker": "E:\\GitProject\\StarProCleanPC\\StarProCleanPC\\FastCleanWindow.xaml",
+              "RelativeDocumentMoniker": "FastCleanWindow.xaml",
+              "ToolTip": "E:\\GitProject\\StarProCleanPC\\StarProCleanPC\\FastCleanWindow.xaml",
+              "RelativeToolTip": "FastCleanWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-19T08:04:07.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "E:\\GitProject\\StarProCleanPC\\StarProCleanPC\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "E:\\GitProject\\StarProCleanPC\\StarProCleanPC\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-19T08:04:02.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FullCleanWindow.xaml",
+              "DocumentMoniker": "E:\\GitProject\\StarProCleanPC\\StarProCleanPC\\FullCleanWindow.xaml",
+              "RelativeDocumentMoniker": "FullCleanWindow.xaml",
+              "ToolTip": "E:\\GitProject\\StarProCleanPC\\StarProCleanPC\\FullCleanWindow.xaml",
+              "RelativeToolTip": "FullCleanWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-19T08:04:08.992Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
